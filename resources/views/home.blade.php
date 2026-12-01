@@ -189,7 +189,7 @@
         </p>
     </div>
 
-    <form class="form" method="POST" action="{{ url('/contact') }}" novalidate>
+    <form class="form" method="POST" action="{{ url('/contact') }}#contact" novalidate>
         @csrf
         @if (session('message_sent'))
             <p class="form__ok" role="status">{{ session('message_sent') }}</p>
