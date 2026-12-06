@@ -212,7 +212,12 @@
                 @error('message') aria-invalid="true" aria-describedby="c-msg-err" @enderror>{{ old('message') }}</textarea>
             @error('message')<p class="field__err" id="c-msg-err">{{ $message }}</p>@enderror
         </div>
+        <div class="field">
+            <div class="cf-turnstile" data-sitekey="{{ config('services.turnstile.site_key') }}"></div>
+            @error('cf-turnstile-response')<p class="field__err" role="alert">{{ $message }}</p>@enderror
+        </div>
         <button type="submit" class="btn btn--signal btn--lg">Send message</button>
     </form>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </section>
 @endsection

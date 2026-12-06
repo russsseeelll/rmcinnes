@@ -36,6 +36,11 @@ return [
         'dashboard' => env('GRAFANA_DASHBOARD_PATH', '/d/rmcinnes-live/rmcinnes-co-uk-live'),
     ],
 
+    'turnstile' => [
+        'site_key' => env('TURNSTILE_SITE_KEY'),
+        'secret' => env('TURNSTILE_SECRET_KEY'),
+    ],
+
     'strava' => [
         'client_id' => env('STRAVA_CLIENT_ID'),
         'client_secret' => env('STRAVA_CLIENT_SECRET'),
